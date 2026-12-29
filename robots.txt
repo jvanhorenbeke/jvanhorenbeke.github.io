@@ -1,0 +1,8 @@
+User-agent: Googlebot
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+Allow: /
+
+User-agent: *
+Disallow: /
